@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+    <!-- css -->
+    <link rel="stylesheet" href="style.css"/>
+    <!-- js -->
+    <script src="script.js" defer></script>
+
+    <title>Dictionary</title>
+
+  </head>
+  <body>
+
+    <header>
+      <span class="wordmark">Your online dictionary</span>
+      <span class="tagline">Merriam-Webster Dictionary API</span>
+    </header>
+
+    <main>
+      <h1>What's the word?</h1>
+      <p class="sub">Enter any English word to retrieve its first collegiate definition.</p>
+
+      <div class="search-wrap">
+        <input
+          id="wordInput"
+          type="text"
+          placeholder="e.g. ephemeral, lucid, serendipity…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="searchBtn">Help me!</button>
+      </div>
+
+      <div id="result"></div>
+    </main>
+
+  </body>
+</html>

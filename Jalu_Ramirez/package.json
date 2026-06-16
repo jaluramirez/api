@@ -1,0 +1,16 @@
+{
+  "name": "jalu_ramirez",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "start": "npm run lite",
+    "lite": "lite-server"
+  },
+  "keywords": [],
+  "author": "Jalu",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
